@@ -21,6 +21,21 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://elevixapps.com/arrow-elevix/index.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://elevixapps.com/arrow-elevix/terms.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevixapps.com/arrow-elevix/privacy.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://elevixapps.com/rankbound/</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.9</priority>
